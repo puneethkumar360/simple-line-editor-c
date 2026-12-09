@@ -1,0 +1,4 @@
+line_editor
+*.o
+__pycache__/
+notes.txt
