@@ -1,0 +1,27 @@
+name: Build, test and demonstrate C editor
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  line-editor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile C11 with warnings as errors
+        run: gcc -std=c11 -Wall -Wextra -Wpedantic -Werror -O2 line_editor.c -o line_editor
+      - name: Verify editing, persistence and error handling
+        run: python3 tests/test_editor.py
+      - name: Demonstrate the actual terminal program
+        run: |
+          echo 'Puneeth Kumar V - Activity 7'
+          echo 'Commands used in this demonstration:'
+          cat examples/demo.commands
+          echo 'Actual line-editor output:'
+          ./line_editor < examples/demo.commands
+          echo 'Saved document:'
+          cat demo.txt

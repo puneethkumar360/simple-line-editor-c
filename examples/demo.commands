@@ -1,0 +1,12 @@
+i 1 Portfolio Building
+i 2 Learning C
+i 2 Inserted in the middle
+p
+d 2
+f Learning
+c
+w demo.txt
+o demo.txt
+p
+d 9
+q
