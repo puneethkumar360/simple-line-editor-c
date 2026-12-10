@@ -32,3 +32,13 @@ From this folder, run `python3 tests/test_editor.py`. The tests compile the C so
 ## Repository
 
 https://github.com/puneethkumar360/simple-line-editor-c
+
+## Live GitHub terminal demonstration
+
+[Successful build, 8 tests, and actual terminal demo](https://github.com/puneethkumar360/simple-line-editor-c/actions/runs/48518165718/job/149053591462).
+
+The GitHub Actions workflow compiles the C11 source with warnings treated as errors, executes the verification suite, and runs `./line_editor < examples/demo.commands`. The demonstration inserts, displays and deletes lines, searches, counts, saves and reloads a file, and handles an invalid deletion.
+
+![Actual successful terminal demonstration](evidence/Activity_7_GitHub_Terminal_Demo.png)
+
+The screenshot is from the live GitHub Actions job. It proves program execution; it does not replace the required handwritten design photo.
